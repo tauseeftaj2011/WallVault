@@ -1004,12 +1004,16 @@
       // 6. GENERATE THUMBNAILS ON LOAD
       // ---------------------------------------------------------------------
       function generateAllThumbnails() {
-        const offscreen = document.createElement('canvas');
-        WALLPAPERS.forEach((wp) => {
-          renderWallpaperToCanvas(offscreen, wp, false);
-          thumbCache.set(wp.id, offscreen.toDataURL('image/png'));
-        });
-      }
+  const offscreen = document.createElement('canvas');
+  WALLPAPERS.forEach((wp) => {
+    if (wp.image) {
+      thumbCache.set(wp.id, wp.image);
+    } else {
+      renderWallpaperToCanvas(offscreen, wp, false);
+      thumbCache.set(wp.id, offscreen.toDataURL('image/png'));
+    }
+  });
+}
 
       // ---------------------------------------------------------------------
       // 7. RENDER CATEGORY PILLS & GALLERY

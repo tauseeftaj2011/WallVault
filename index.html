@@ -1142,13 +1142,26 @@
         }
       }
 
-      // High-Res PNG Download Handler
-      downloadPngBtn.addEventListener('click', () => {
-        if (!currentModalWallpaper) return;
-        const wp = currentModalWallpaper;
-        downloadPngBtn.disabled = true;
-        downloadBtnText.textContent = `Rendering ${wp.resolution}...`;
+    downloadPngBtn.addEventListener('click', () => {
+  if (!currentModalWallpaper) return;
+  const wp = currentModalWallpaper;
 
+  // Download real uploaded images directly
+  if (wp.image) {
+    const link = document.createElement('a');
+    const safeName = wp.title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    link.download = `${safeName}.jpg`;
+    link.href = wp.image;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    showToast(`Downloaded ${wp.title}`);
+    return;
+  }
+
+  downloadPngBtn.disabled = true;
+  // ...keep the rest of the existing code below this...
+      
         // Allow UI to paint loading state before heavy 4K canvas export
         setTimeout(() => {
           try {

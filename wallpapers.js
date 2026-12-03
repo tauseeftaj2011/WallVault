@@ -223,6 +223,36 @@ const WALLPAPERS = [
     tags: ['lofi', 'cyberpunk', 'rain', 'cozy', 'android', '4k'],
     image: 'images/lofi-cyberpunk-rainy-window.webp',
   },
+  {
+    id: 17,
+    title: "Sheru Bhai Trillionaire Monochrome Suit",
+    category: "Dark",
+    orientation: "Mobile",
+    aspect: "9:16",
+    resolution: "1440×2560",
+    image: "sheru-bhai-trillionaire-bw.jpeg",
+    tags: ["sheru bhai", "sherubhai", "lion", "white lion", "trillionaire", "suit", "monochrome", "attitude", "viral", "4k"]
+  },
+  {
+    id: 18,
+    title: "Sheru Bhai Boss White Suit & Sunglasses",
+    category: "Minimal",
+    orientation: "Mobile",
+    aspect: "9:16",
+    resolution: "1440×2560",
+    image: "sheru-bhai-sunglasses-suit.jpeg",
+    tags: ["sheru bhai", "sherubhai", "lion", "sunglasses", "white suit", "boss", "sigma", "viral", "4k"]
+  },
+  {
+    id: 19,
+    title: "Sheru Bhai Purple Edition 4K Wallpaper",
+    category: "Dark",
+    orientation: "Mobile",
+    aspect: "9:16",
+    resolution: "1440×2560",
+    image: "sheru-bhai-purple-4k.jpeg",
+    tags: ["sheru bhai", "sherubhai", "purple", "typography", "lion", "viral", "amoled", "4k"]
+  }
 ];
 
 // Seeded RNG so thumbnail & 4K canvas download always match

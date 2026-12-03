@@ -225,7 +225,7 @@ const WALLPAPERS = [
   },
   {
     id: 17,
-    title: "Sheru Bhai Trillionaire Monochrome Suit",
+  image: "images/sheru-bhai-trillionaire-bw.jpeg",
     category: "Dark",
     orientation: "Mobile",
     aspect: "9:16",
@@ -235,7 +235,7 @@ const WALLPAPERS = [
   },
   {
     id: 18,
-    title: "Sheru Bhai Boss White Suit & Sunglasses",
+   image: "images/sheru-bhai-sunglasses-suit.jpeg",
     category: "Minimal",
     orientation: "Mobile",
     aspect: "9:16",
@@ -245,7 +245,8 @@ const WALLPAPERS = [
   },
   {
     id: 19,
-    title: "Sheru Bhai Purple Edition 4K Wallpaper",
+   image: "images/sheru-bhai-purple-4k.jpeg",
+```[cite: 1, 2]
     category: "Dark",
     orientation: "Mobile",
     aspect: "9:16",

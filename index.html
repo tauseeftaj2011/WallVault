@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5RXBZ8GN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WallVault — Free 4K &amp; AMOLED Wallpapers</title>
+  <meta name="description" content="Download free 4K desktop and AMOLED mobile wallpapers. Fast, clean, uncompressed backgrounds with display optimization guides for every screen." />
+  <link rel="canonical" href="https://wallvault.online/" />
+  <link rel="icon" type="image/png" href="/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="/favicon.png?v=2" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              400: '#9b7dff',
+              500: '#7c5cff',
+              600: '#6544e8',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-[#09090d] dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-300">
+
+  <!-- Sticky Glassmorphic Header -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-white/80 dark:bg-[#09090d]/80 border-b border-slate-200/80 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="/" id="logoReset" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-brand-500/25 group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <span class="text-xl font-extrabold tracking-tight">Wall<span class="text-brand-500">Vault</span></span>
+      </a>
+
+      <!-- Desktop Search Bar -->
+      <div class="hidden md:flex flex-1 max-w-md relative">
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <input
+          type="text"
+          id="searchDesktop"
+          placeholder="Search 4K, AMOLED, cyber, nature, lofi..."
+          class="w-full pl-10 pr-4 py-2 rounded-full text-sm bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-brand-500 transition-all"
+        />
+      </div>
+
+      <!-- Navigation & Theme Toggle -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#displayGuide" class="hidden sm:inline-block px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-500 transition-colors">
+          Display Guide
+        </a>
+        <a href="/about.html" class="hidden sm:inline-block px-3 py-1.5 rounded-xl text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-brand-500 transition-colors">
+          About
+        </a>
+        <button
+          id="themeToggle"
+          aria-label="Toggle Dark or Light Mode"
+          class="p-2.5 rounded-xl bg-slate-100 dark:bg-white/5 hover:bg-slate-200 dark:hover:bg-white/10 border border-slate-200 dark:border-white/10 transition-colors"
+        >
+          <svg class="w-5 h-5 text-amber-400 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg class="w-5 h-5 text-slate-700 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero & Filter Bar -->
+  <section class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pt-8 pb-4">
+    <div class="text-center max-w-2xl mx-auto mb-6">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-600 dark:text-brand-400 border border-brand-500/20 mb-3">
+        <span class="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse"></span>
+        100% Free • Instant 4K Downloads
+      </span>
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight mb-3">
+        Ultra-Crisp <span class="bg-gradient-to-r from-brand-500 to-fuchsia-500 bg-clip-text text-transparent">4K &amp; AMOLED</span> Wallpapers
+      </h1>
+      <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400">
+        Tap any wallpaper to open its dedicated high-resolution download page with full resolution specs and device setup notes.
+      </p>
+    </div>
+
+    <!-- Mobile Search Bar -->
+    <div class="md:hidden mb-4 relative">
+      <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+      </svg>
+      <input
+        type="text"
+        id="searchMobile"
+        placeholder="Search 4K, AMOLED, cyber, nature, lofi..."
+        class="w-full pl-10 pr-4 py-2.5 rounded-full text-sm bg-white dark:bg-white/5 border border-slate-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-brand-500"
+      />
+    </div>
+
+    <!-- Filter Controls -->
+    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 bg-white dark:bg-white/[0.03] p-3 rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div id="categoryFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:pb-0"></div>
+
+      <div id="orientationFilters" class="flex items-center gap-1.5 bg-slate-100 dark:bg-white/5 p-1 rounded-xl shrink-0 self-start lg:self-auto">
+        <button data-orient="All" class="orient-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-brand-500 text-slate-900 dark:text-white shadow-sm">All</button>
+        <button data-orient="Mobile" class="orient-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Mobile (9:16)</button>
+        <button data-orient="Desktop" class="orient-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">Desktop (16:9)</button>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between mt-4 px-1">
+      <p id="resultCount" class="text-xs font-medium text-slate-500 dark:text-slate-400">Loading wallpapers...</p>
+      <button id="clearFiltersBtn" class="hidden text-xs font-semibold text-brand-500 hover:underline">Reset Filters</button>
+    </div>
+  </section>
+
+  <!-- Double-Section Gallery -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 pb-16 flex-1 space-y-12">
+
+    <!-- SECTION 1: MOBILE WALLPAPERS (9:16 PORTRAIT) -->
+    <section id="mobileSection">
+      <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-200/80 dark:border-white/10">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-xl bg-brand-500/15 text-brand-500 flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold tracking-tight">Mobile Wallpapers</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">True 9:16 vertical ratio for iPhone &amp; Android</p>
+          </div>
+        </div>
+        <span id="mobileCount" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10"></span>
+      </div>
+      <div id="mobileGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3.5 sm:gap-5"></div>
+    </section>
+
+    <!-- SECTION 2: DESKTOP WALLPAPERS (16:9 WIDESCREEN) -->
+    <section id="desktopSection">
+      <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-200/80 dark:border-white/10">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-xl bg-fuchsia-500/15 text-fuchsia-500 flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </span>
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold tracking-tight">Desktop 4K Wallpapers</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">True 16:9 widescreen ratio for PC &amp; Mac monitors</p>
+          </div>
+        </div>
+        <span id="desktopCount" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10"></span>
+      </div>
+      <div id="desktopGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-20">
+      <h3 class="text-lg font-bold mb-1">No wallpapers found</h3>
+      <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Try a different search term or reset your filters.</p>
+      <button id="emptyResetBtn" class="px-4 py-2 rounded-xl bg-brand-500 hover:bg-brand-600 text-white text-sm font-semibold transition-colors">
+        Show All Wallpapers
+      </button>
+    </div>
+
+    <!-- EDITORIAL DISPLAY & WALLPAPER OPTIMIZATION GUIDE -->
+    <section id="displayGuide" class="pt-8 border-t border-slate-200/80 dark:border-white/10 space-y-8">
+      <div class="max-w-3xl space-y-2">
+        <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-brand-500/10 text-brand-600 dark:text-brand-400 border border-brand-500/20">
+          Display &amp; Resolution Guide
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+          How to Choose &amp; Optimize 4K and AMOLED Wallpapers
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+          Most wallpapers shared on social media or messaging apps undergo heavy JPEG re-compression, introducing blocky artifacts and washed-out blacks on modern high-DPI screens. WallVault formats every background to native display ratios so your home screen and lock screen stay sharp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white dark:bg-[#12121a] rounded-3xl border border-slate-200/80 dark:border-white/10 p-6 space-y-3 shadow-sm">
+          <h3 class="text-lg font-bold">1. True-Black (#000000) AMOLED Advantage</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Unlike traditional backlit LCD panels, OLED and AMOLED displays illuminate each sub-pixel independently. When a wallpaper uses true pitch-black pixels (<code class="text-xs px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/10">#000000</code>) rather than dark gray, those pixels remain completely powered off—eliminating backlight bleed at night and reducing display power draw on always-on lock screens.
+          </p>
+        </article>
+
+        <article class="bg-white dark:bg-[#12121a] rounded-3xl border border-slate-200/80 dark:border-white/10 p-6 space-y-3 shadow-sm">
+          <h3 class="text-lg font-bold">2. Native 9:16 &amp; 16:9 Aspect Matching</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Applying a horizontal desktop image onto a vertical phone forces your operating system to crop and upscale the center pixels, blurring fine details. WallVault separates vertical <strong>1440×2560 (QHD+ 9:16)</strong> mobile wallpapers from widescreen <strong>3840×2160 (4K UHD 16:9)</strong> desktop backgrounds so every image aligns cleanly without distortion.
+          </p>
+        </article>
+
+        <article class="bg-white dark:bg-[#12121a] rounded-3xl border border-slate-200/80 dark:border-white/10 p-6 space-y-3 shadow-sm">
+          <h3 class="text-lg font-bold">3. Uncompressed Local 4K Rendering</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+            Our procedural series (such as <em>AMOLED Obsidian Mountains</em>, <em>Neon Cyber Horizon</em>, and <em>Solar Eclipse AMOLED</em>) uses deterministic HTML5 Canvas algorithms to render lossless PNG files directly in your browser at full native resolution, preventing color banding across smooth sunset and nebula gradients.
+          </p>
+        </article>
+      </div>
+
+      <!-- FAQ Section -->
+      <div class="bg-white dark:bg-[#12121a] rounded-3xl border border-slate-200/80 dark:border-white/10 p-6 sm:p-8 space-y-6 shadow-sm">
+        <h3 class="text-xl font-extrabold tracking-tight">Frequently Asked Questions</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+          <div class="space-y-1.5">
+            <h4 class="font-bold text-slate-900 dark:text-slate-100">Why does my phone zoom in when I set a wallpaper?</h4>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              Both iOS and Android apply a slight parallax or perspective zoom by default so the wallpaper shifts as you tilt your phone or swipe between home pages. Pinch outward with two fingers on the wallpaper preview screen before tapping <strong>Set</strong> to lock the image at its true 100% framing.
+            </p>
+          </div>
+          <div class="space-y-1.5">
+            <h4 class="font-bold text-slate-900 dark:text-slate-100">Are WallVault wallpapers free to download?</h4>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              Yes. Every wallpaper on WallVault is free to download for personal use on your smartphones, tablets, laptops, and desktop monitors without watermarks or account registration. See our <a href="/terms.html" class="text-brand-500 font-semibold hover:underline">Terms of Use</a> for full licensing details.
+            </p>
+          </div>
+          <div class="space-y-1.5">
+            <h4 class="font-bold text-slate-900 dark:text-slate-100">Which resolution works best for 1080p or 1440p monitors?</h4>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              Our <strong>3840×2160 (16:9)</strong> desktop wallpapers downscale cleanly onto 2560×1440 (QHD) and 1920×1080 (Full HD) monitors because they share the exact same 16:9 aspect ratio, giving you extra pixel density and sharper edges.
+            </p>
+          </div>
+          <div class="space-y-1.5">
+            <h4 class="font-bold text-slate-900 dark:text-slate-100">How do I keep lock-screen clocks readable?</h4>
+            <p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+              Choose wallpapers from our <strong>AMOLED</strong>, <strong>Dark</strong>, or <strong>Minimal</strong> categories, which preserve clean low-contrast space in the upper third of the frame where iOS and Android place clock digits and lock-screen widgets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200/80 dark:border-white/10 bg-white/60 dark:bg-white/[0.02] mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-slate-800 dark:text-slate-200">WallVault</span>
+        <span>•</span>
+        <span>© 2026 WallVault.online</span>
+      </div>
+      <nav class="flex flex-wrap items-center justify-center gap-4 font-medium">
+        <a href="/about.html" class="hover:text-brand-500 transition-colors">About</a>
+        <a href="/contact.html" class="hover:text-brand-500 transition-colors">Contact</a>
+        <a href="/privacy.html" class="hover:text-brand-500 transition-colors">Privacy Policy</a>
+        <a href="/terms.html" class="hover:text-brand-500 transition-colors">Terms of Use</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Shared Wallpaper Catalog & Renderer -->
+  <script src="wallpapers.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const hashMatch = window.location.hash.match(/^#wallpaper-(\d+)$/);
+      if (hashMatch) {
+        window.location.replace(`download.html?id=${hashMatch[1]}`);
+        return;
+      }
+
+      let activeCategory = 'All';
+      let activeOrientation = 'All';
+      let searchQuery = '';
+      const thumbCache = new Map();
+
+      const mobileSection = document.getElementById('mobileSection');
+      const desktopSection = document.getElementById('desktopSection');
+      const mobileGrid = document.getElementById('mobileGrid');
+      const desktopGrid = document.getElementById('desktopGrid');
+      const mobileCount = document.getElementById('mobileCount');
+      const desktopCount = document.getElementById('desktopCount');
+
+      const categoryFiltersEl = document.getElementById('categoryFilters');
+      const orientationFiltersEl = document.getElementById('orientationFilters');
+      const searchDesktop = document.getElementById('searchDesktop');
+      const searchMobile = document.getElementById('searchMobile');
+      const resultCount = document.getElementById('resultCount');
+      const clearFiltersBtn = document.getElementById('clearFiltersBtn');
+      const emptyState = document.getElementById('emptyState');
+      const emptyResetBtn = document.getElementById('emptyResetBtn');
+
+      const themeToggle = document.getElementById('themeToggle');
+      try {
+        if (localStorage.getItem('wallvault-theme') === 'light') {
+          document.documentElement.classList.remove('dark');
+        }
+      } catch (e) {}
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        try { localStorage.setItem('wallvault-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      });
+
+      const offscreen = document.createElement('canvas');
+      WALLPAPERS.forEach((wp) => {
+        if (wp.image) {
+          thumbCache.set(wp.id, wp.image);
+        } else {
+          renderWallpaperToCanvas(offscreen, wp, false);
+          thumbCache.set(wp.id, offscreen.toDataURL('image/png'));
+        }
+      });
+
+      function renderCategoryPills() {
+        categoryFiltersEl.innerHTML = CATEGORIES.map((cat) => {
+          const isActive = cat === activeCategory;
+          return `
+            <button
+              data-cat="${cat}"
+              class="cat-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                isActive
+                  ? 'bg-brand-500 text-white shadow-md shadow-brand-500/25'
+                  : 'bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-white/10'
+              }"
+            >
+              ${cat}
+            </button>
+          `;
+        }).join('');
+      }
+
+      function buildCard(wp, isMobile) {
+        const thumbUrl = thumbCache.get(wp.id);
+        const resLabel = wp.resolution || (isMobile ? '1440×2560' : '3840×2160');
+        const ratioClass = isMobile ? 'aspect-[9/16]' : 'aspect-video';
+        const aspectLabel = wp.aspect || (isMobile ? '9:16' : '16:9');
+
+        return `
+          <a
+            href="download.html?id=${wp.id}"
+            class="wallpaper-card group cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-[#12121a] border border-slate-200/80 dark:border-white/10 shadow-sm hover:shadow-xl hover:shadow-brand-500/15 hover:border-brand-500/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+          >
+            <div class="relative ${ratioClass} bg-black overflow-hidden">
+              <img
+                src="${thumbUrl}"
+                alt="${wp.title} ${resLabel} wallpaper"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
+              <div class="absolute top-2 right-2">
+                <span class="px-2 py-0.5 rounded-lg text-[10px] font-semibold bg-black/65 text-slate-100 backdrop-blur-md border border-white/10">
+                  ${resLabel}
+                </span>
+              </div>
+              <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/75 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-end p-2.5">
+                <span class="px-2.5 py-1 rounded-lg bg-brand-500 text-white text-[11px] font-semibold shadow">
+                  Download 4K
+                </span>
+              </div>
+            </div>
+            <div class="p-3 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h3 class="text-xs sm:text-sm font-bold truncate group-hover:text-brand-500 transition-colors">${wp.title}</h3>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${wp.category} • ${aspectLabel}</p>
+              </div>
+              <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-xl bg-slate-100 dark:bg-white/5 group-hover:bg-brand-500 group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        `;
+      }
+
+      function renderGallery() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = [...WALLPAPERS].reverse().filter((wp) => {
+          const matchCat = activeCategory === 'All' || wp.category === activeCategory;
+          const matchOrient = activeOrientation === 'All' || wp.orientation === activeOrientation;
+          const matchQuery =
+            !q ||
+            (wp.title || '').toLowerCase().includes(q) ||
+            (wp.category || '').toLowerCase().includes(q) ||
+            (wp.resolution || '').toLowerCase().includes(q) ||
+            (wp.tags || []).some((t) => t.toLowerCase().includes(q));
+          return matchCat && matchOrient && matchQuery;
+        });
+
+        const mobileList = filtered.filter((wp) => wp.orientation !== 'Desktop');
+        const desktopList = filtered.filter((wp) => wp.orientation === 'Desktop');
+
+        const hasFilters = activeCategory !== 'All' || activeOrientation !== 'All' || q.length > 0;
+        clearFiltersBtn.classList.toggle('hidden', !hasFilters);
+        resultCount.textContent = `Showing ${filtered.length} of ${WALLPAPERS.length} wallpapers`;
+
+        if (filtered.length === 0) {
+          mobileSection.classList.add('hidden');
+          desktopSection.classList.add('hidden');
+          emptyState.classList.remove('hidden');
+          return;
+        }
+
+        emptyState.classList.add('hidden');
+
+        if (mobileList.length > 0) {
+          mobileSection.classList.remove('hidden');
+          mobileCount.textContent = `${mobileList.length} wallpapers`;
+          mobileGrid.innerHTML = mobileList.map((wp) => buildCard(wp, true)).join('');
+        } else {
+          mobileSection.classList.add('hidden');
+        }
+
+        if (desktopList.length > 0) {
+          desktopSection.classList.remove('hidden');
+          desktopCount.textContent = `${desktopList.length} wallpapers`;
+          desktopGrid.innerHTML = desktopList.map((wp) => buildCard(wp, false)).join('');
+        } else {
+          desktopSection.classList.add('hidden');
+        }
+      }
+
+      categoryFiltersEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.cat-btn');
+        if (!btn) return;
+        activeCategory = btn.dataset.cat;
+        renderCategoryPills();
+        renderGallery();
+      });
+
+      orientationFiltersEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.orient-btn');
+        if (!btn) return;
+        activeOrientation = btn.dataset.orient;
+        orientationFiltersEl.querySelectorAll('.orient-btn').forEach((b) => {
+          const active = b === btn;
+          b.className = `orient-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+            active
+              ? 'bg-white dark:bg-brand-500 text-slate-900 dark:text-white shadow-sm'
+              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+          }`;
+        });
+        renderGallery();
+      });
+
+      function handleSearch(val) {
+        searchQuery = val;
+        searchDesktop.value = val;
+        searchMobile.value = val;
+        renderGallery();
+      }
+      searchDesktop.addEventListener('input', (e) => handleSearch(e.target.value));
+      searchMobile.addEventListener('input', (e) => handleSearch(e.target.value));
+
+      function resetAllFilters() {
+        activeCategory = 'All';
+        activeOrientation = 'All';
+        handleSearch('');
+        renderCategoryPills();
+        orientationFiltersEl.querySelector('[data-orient="All"]').click();
+      }
+      clearFiltersBtn.addEventListener('click', resetAllFilters);
+      emptyResetBtn.addEventListener('click', resetAllFilters);
+      document.getElementById('logoReset').addEventListener('click', (e) => {
+        e.preventDefault();
+        resetAllFilters();
+      });
+
+      renderCategoryPills();
+      renderGallery();
+    })();
+  </script>
+</body>
+</html>
